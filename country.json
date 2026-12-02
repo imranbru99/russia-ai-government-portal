@@ -1,0 +1,419 @@
+{
+  "name": "Russia",
+  "slug": "russia",
+  "iso2": "RU",
+  "accent": "#0039A6",
+  "capital": "Moscow",
+  "officialName": "Russian Federation",
+  "tagline": "Moscow desks for the Mishustin government and Gosuslugi",
+  "population": "About 146 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Russian"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Names President Vladimir Putin and Prime Minister Mikhail Mishustin",
+    "Uses the Health, Education and Social Fund ministries rather than a generic grid",
+    "Routes by federal subject and district, from Moscow and Tatarstan to Krasnodar Krai"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "internal-affairs",
+    "labour",
+    "construction"
+  ],
+  "nationalFocus": "Gosuslugi requests into the civilian ministries and the Federal Tax Service.",
+  "geo": {
+    "levels": [
+      "Federal subject",
+      "District",
+      "Settlement"
+    ],
+    "regions": [
+      {
+        "name": "Moscow",
+        "districts": [
+          {
+            "name": "Central",
+            "areas": [
+              "Tverskoy",
+              "Arbat"
+            ]
+          },
+          {
+            "name": "Southern",
+            "areas": [
+              "Nagatino",
+              "Tsaritsyno"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint Petersburg",
+        "districts": [
+          {
+            "name": "Central",
+            "areas": [
+              "Admiralteysky",
+              "Liteyny"
+            ]
+          },
+          {
+            "name": "Nevsky",
+            "areas": [
+              "Nevsky",
+              "Rybatskoye"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tatarstan",
+        "districts": [
+          {
+            "name": "Kazan",
+            "areas": [
+              "Vakhitovsky",
+              "Sovetsky"
+            ]
+          },
+          {
+            "name": "Naberezhnye Chelny",
+            "areas": [
+              "Central",
+              "Avtozavodsky"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Krasnodar Krai",
+        "districts": [
+          {
+            "name": "Krasnodar",
+            "areas": [
+              "Central",
+              "Karasunsky"
+            ]
+          },
+          {
+            "name": "Sochi",
+            "areas": [
+              "Central",
+              "Adler"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal semi-presidential republic. The President is head of state. The Prime Minister chairs the Government.",
+  "executive": "President Vladimir Putin is head of state. Mikhail Mishustin is Prime Minister. Checked 2 December 2026.",
+  "repoDescription": "Russia citizen desk for Prime Minister Mikhail Mishustin's government and Gosuslugi, including the Health Ministry, the Federal Tax Service, and the Social Fund.",
+  "sources": [
+    "http://government.ru/",
+    "https://www.gosuslugi.ru/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The federal health ministry sets the compulsory medical-insurance rules and the public-hospital framework residents meet through Gosuslugi.",
+      "services": [
+        {
+          "name": "OMS policy check",
+          "description": "Check the compulsory medical-insurance policy recorded for a person."
+        },
+        {
+          "name": "Clinic attachment",
+          "description": "Ask to attach to a polyclinic after a move."
+        },
+        {
+          "name": "Hospital referral status",
+          "description": "Ask a hospital whether a polyclinic referral has arrived."
+        }
+      ],
+      "commonIssues": [
+        "Policy still issued in a previous region",
+        "Attachment refused because the address registration is old",
+        "Referral missing the polyclinic number"
+      ],
+      "documentTips": [
+        "The insurance number and the internal passport are required.",
+        "Update the address registration first."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a medical-insurance policy",
+          "steps": [
+            {
+              "title": "Quote the policy number",
+              "body": "A name search is not how the fund opens the record."
+            },
+            {
+              "title": "Update the registration",
+              "body": "The polyclinic list follows the registered address."
+            },
+            {
+              "title": "Quote the number",
+              "body": "The hospital will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The federal education ministry covers schools and the education records regions use for enrolment. Higher education sits with its own ministry; this desk is the school side.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Ask the local education office for a place in a state school."
+        },
+        {
+          "name": "School-certificate copy",
+          "description": "Request a school certificate for work or further study."
+        },
+        {
+          "name": "Grade-record request",
+          "description": "Ask the school for the grade record a transfer requires."
+        }
+      ],
+      "commonIssues": [
+        "School says the settlement is outside its catchment",
+        "Certificate name differs from the passport",
+        "Record not released by the old school"
+      ],
+      "documentTips": [
+        "The birth record and the parent's passport are required.",
+        "Quote the school and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a state-school place",
+          "steps": [
+            {
+              "title": "Start at the district office",
+              "body": "A school cannot invent a place the office has not confirmed."
+            },
+            {
+              "title": "Match the passport",
+              "body": "A later name change needs the civil document."
+            },
+            {
+              "title": "Get the release",
+              "body": "The new district will not open a file without it."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Receipt",
+      "description": "The finance ministry steers the Federal Tax Service for the taxpayer number and filings.",
+      "services": [
+        {
+          "name": "Taxpayer-number request",
+          "description": "Ask the Federal Tax Service for an identification number for a person or a firm."
+        },
+        {
+          "name": "Tax-clearance request",
+          "description": "Request a clearance a contract office has asked for."
+        },
+        {
+          "name": "Payment copy",
+          "description": "Ask for a copy of a tax payment already made."
+        }
+      ],
+      "commonIssues": [
+        "Request refused because the passport data do not match",
+        "Clearance older than the office allows",
+        "Copy requested without the document number"
+      ],
+      "documentTips": [
+        "The passport and the name must agree.",
+        "Quote the taxpayer number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a taxpayer number",
+          "steps": [
+            {
+              "title": "Match the passport",
+              "body": "A trading name is not the taxpayer."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A company name can match more than one file."
+            },
+            {
+              "title": "Give the document number",
+              "body": "A month alone can match many payments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "The interior ministry issues the internal passport and the address registration that other desks copy.",
+      "services": [
+        {
+          "name": "Internal-passport renewal",
+          "description": "Renew an internal passport at the interior office for your district."
+        },
+        {
+          "name": "Address registration",
+          "description": "Register an address so schools and clinics see the right district."
+        },
+        {
+          "name": "Police-certificate request",
+          "description": "Request a police certificate for a stated purpose."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the old passport or the loss report",
+        "Other offices still use the old registration",
+        "Purpose does not match the letter that asked for it"
+      ],
+      "documentTips": [
+        "Bring whichever the office asked for.",
+        "File the change before those requests."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew an internal passport",
+          "steps": [
+            {
+              "title": "Book the district office",
+              "body": "A Moscow district will not finish a Kazan file by phone."
+            },
+            {
+              "title": "File the address",
+              "body": "Other offices copy this registration."
+            },
+            {
+              "title": "Match the purpose",
+              "body": "A certificate for one use is not reused for another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour and Social Protection",
+      "icon": "HandHeart",
+      "description": "This ministry steers the Social Fund of Russia for pensions, benefits and the social-protection files that are not the tax office.",
+      "services": [
+        {
+          "name": "Social-fund benefit question",
+          "description": "Ask the Social Fund about a benefit already in payment."
+        },
+        {
+          "name": "Pension-start enquiry",
+          "description": "Ask when a pension file can be opened."
+        },
+        {
+          "name": "Family-payment application",
+          "description": "Apply for a family payment the Social Fund administers."
+        }
+      ],
+      "commonIssues": [
+        "Benefit cut because a change of work was reported late",
+        "File missing documented employment periods",
+        "Application missing the children's documents"
+      ],
+      "documentTips": [
+        "Quote the employer and the month.",
+        "Bring the work papers you have."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask the Social Fund about a benefit",
+          "steps": [
+            {
+              "title": "Quote the month",
+              "body": "The fund will not review a whole career in one visit."
+            },
+            {
+              "title": "Bring the work papers",
+              "body": "The fund cannot invent missing periods."
+            },
+            {
+              "title": "List the children",
+              "body": "The office will not guess the household."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "construction",
+      "name": "Ministry of Construction, Housing and Utilities",
+      "icon": "Home",
+      "description": "The construction ministry covers housing and utilities policy and the capital-repair and housing files residents raise with the managing company and the region.",
+      "services": [
+        {
+          "name": "Capital-repair account",
+          "description": "Ask which capital-repair account a building pays into."
+        },
+        {
+          "name": "Utilities-charge question",
+          "description": "Ask how a utilities charge on a housing bill should be read."
+        },
+        {
+          "name": "Housing-programme status",
+          "description": "Ask about a housing-programme file already lodged with the region."
+        }
+      ],
+      "commonIssues": [
+        "Account still in a previous managing company's name",
+        "Bill still in a previous occupier's name",
+        "Status request missing the file number"
+      ],
+      "documentTips": [
+        "Quote the building address and the account if you have it.",
+        "Bring the address registration."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a capital-repair account",
+          "steps": [
+            {
+              "title": "Quote the building",
+              "body": "A district name can match many buildings."
+            },
+            {
+              "title": "Bring the registration",
+              "body": "Paying the bill does not transfer the name."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "The ministry will not search on a first name alone."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
